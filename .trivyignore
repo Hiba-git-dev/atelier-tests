@@ -1,0 +1,5 @@
+# Correctifs publies en amont mais pas encore disponibles dans les depots Alpine
+# de l'image node:22-alpine. A reexaminer a la prochaine mise a jour de l'image.
+CVE-2026-140044
+CVE-2026-107494
+CVE-2026-124709
